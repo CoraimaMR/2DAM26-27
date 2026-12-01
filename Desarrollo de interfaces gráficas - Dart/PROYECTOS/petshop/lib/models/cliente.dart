@@ -1,8 +1,9 @@
 
-class Cliente {
+import 'package:petshop/models/entidad.dart';
+
+class Cliente extends Entidad {
 
   // Atributos privados
-  int id;
   String nombre;
   String email;
   String? telefono;
@@ -10,7 +11,7 @@ class Cliente {
 
   // Constructor
   Cliente(
-    this.id,
+    super.id,
     this.nombre,
     this.email,
     this.telefono,
@@ -18,14 +19,14 @@ class Cliente {
   );
 
   // Getters
-  int get getId => id;
+  int get getId => super.id;
   String get getNombre => nombre;
   String get getEmail => email;
   String? get getTelefono => telefono;
   String? get getDireccion => direccion;
 
   // Setters
-  set setId(int valor) {if (valor > 0) id = valor;}
+  set setId(int valor) {if (valor > 0) super.id = valor;}
   set setNombre(String valor) {if (valor.isNotEmpty) nombre = valor;}
   set setEmail(String valor) {if (valor.isNotEmpty) email = valor;}
   set setTelefono(String valor) {if (valor.isNotEmpty) telefono = valor;}

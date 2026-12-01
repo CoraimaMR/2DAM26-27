@@ -1,16 +1,19 @@
-import 'dart:ffi';
 import 'dart:io';
-
 import 'package:petshop/database/supabase_client.dart';
+import 'package:petshop/extensions/extension.dart';
 import 'package:petshop/models/animal.dart';
 import 'package:petshop/models/ave.dart';
+import 'package:petshop/models/caja.dart';
+import 'package:petshop/models/catalogo.dart';
 import 'package:petshop/models/cliente.dart';
 import 'package:petshop/models/conejo.dart';
 import 'package:petshop/models/gato.dart';
 import 'package:petshop/models/mascota.dart';
+import 'package:petshop/models/par.dart';
 import 'package:petshop/models/pedido.dart';
 import 'package:petshop/models/perro.dart';
 import 'package:petshop/models/pez.dart';
+import 'package:petshop/repositories/repository.dart';
 import 'package:petshop/services/venta_service.dart';
 
 void main() async {
@@ -43,7 +46,13 @@ void main() async {
   }
 
   final cliente = Cliente(1, 'Ana López', 'ana@email.com', null, null);
-  final pedido = Pedido(1, cliente, listaMascotas[0], DateTime(2026, 11, 6));
+  final pedido = Pedido(
+    1,
+    cliente,
+    listaMascotas[0],
+    null,
+    DateTime(2026, 11, 6),
+  );
   pedido.mostrarResumen();
 
   print('\n=========== FASE 02: FUNCIONES ===========');
@@ -144,7 +153,7 @@ void main() async {
   }
 
   final mascotasNulas = [
-    Mascota(1, 'Toby', 'Perro', 2, 500, true, null, null),
+    Mascota(1, 'Toby', 'Perro', 2, 500, true, null, 'Vacunado'),
     Mascota(2, 'Luna', 'Gato', 1, 300, true, null, null),
   ];
 
@@ -153,7 +162,77 @@ void main() async {
     mascota.mostrarInformacion();
   }
 
-  // ???
+  pedido.mostrarResumen();
 
-  // print('\n=========== FASE 06: EXTENSIONS ===========');
+  print('\n=========== FASE 06: EXTENSIONS ===========');
+  print('Ocultar email de cliente: ${cliente.email.ocultarEmail()}');
+
+  print('\n===== CATÁLOGO =====');
+  for (final mascota in listaMascotas) {
+    print(mascota.resumen());
+  }
+
+  print('\n=========== FASE 07: GENERICS ===========');
+  final Repository<Mascota> mascotasRepository = Repository<Mascota>();
+  for (final mascota in listaMascotas) {
+    mascotasRepository.add(mascota);
+  }
+
+  final Repository<Cliente> clientesRepository = Repository<Cliente>();
+  for (final cliente in clientes) {
+    clientesRepository.add(cliente);
+  }
+
+  final Repository<Pedido> pedidosRepository = Repository<Pedido>();
+  pedidosRepository.add(pedido);
+
+  print('Mascotas en el repositorio:');
+  for (final mascota in mascotasRepository.getAll()) {
+    print(mascota);
+  }
+
+  print('\nClientes en el repositorio:');
+  for (final cliente in clientesRepository.getAll()) {
+    print(cliente);
+  }
+
+  print('\nPedidos en el repositorio:');
+  for (final pedidoGuardado in pedidosRepository.getAll()) {
+    print(pedidoGuardado);
+  }
+
+  print(
+    '\nMascota encontrada por ID 2: '
+    '${mascotasRepository.findById(2)?.nombre ?? 'No encontrada'}',
+  );
+  print(
+    'Cliente encontrado por ID 1: '
+    '${clientesRepository.findById(1)?.nombre ?? 'No encontrado'}',
+  );
+  print(
+    'Pedido encontrado por ID 1: '
+    '${pedidosRepository.findById(1)?.toString() ?? 'No encontrado'}',
+  );
+
+  final Caja<String> cajaTexto = Caja<String>('Hola');
+  final Caja<int> cajaNumero = Caja<int>(10);
+  print('\nCaja<String>: ${cajaTexto.obtener()}');
+  print('Caja<int>: ${cajaNumero.obtener()}');
+  print('Primero: ${primero<String>(['A', 'B', 'C'])}');
+
+  final Par<String, int> producto = Par<String, int>('Pienso', 50);
+  print('Par: ${producto.clave} -> ${producto.valor}');
+
+  final Catalogo<Mascota> catalogoMascotas = Catalogo<Mascota>();
+  catalogoMascotas.agregar(listaMascotas[0]);
+  print('Catalogo genérico: ${catalogoMascotas.elementos}');
+
+  mascotasRepository.removeById(3);
+  print(
+    'Mascotas después de removeById(3): '
+    '${mascotasRepository.getAll().length}',
+  );
+
+  print('\n=========== FASE 08:  ===========');
+
 }

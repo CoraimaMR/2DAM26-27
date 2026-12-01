@@ -1,11 +1,13 @@
 import 'package:petshop/database/supabase_client.dart';
-import 'package:petshop/extensions/precio_extension.dart';
+import 'package:petshop/extensions/extension.dart';
 import 'package:petshop/models/animal.dart';
 import 'package:petshop/models/ave.dart';
 import 'package:petshop/models/caja.dart';
 import 'package:petshop/models/gato.dart';
+import 'package:petshop/models/iterable.dart';
 import 'package:petshop/models/mascota.dart';
 import 'package:petshop/models/cliente.dart';
+import 'package:petshop/models/par.dart';
 import 'package:petshop/models/pedido.dart';
 import 'package:petshop/models/perro.dart';
 import 'package:petshop/models/pez.dart';
@@ -13,7 +15,6 @@ import 'package:petshop/repositories/repository.dart';
 import 'package:petshop/services/venta_service.dart';
 
 void main() async {
- 
   print('\n=========== CLASE 01 ===========');
   //Comprobación funcionamiento BBDD
   var supabase = DatabaseConfig.client;
@@ -22,9 +23,9 @@ void main() async {
 
   print('\n=========== CLASE 02 ===========');
   // Creación de instancias de las clases
-  final mascota1 = Mascota(1, 'Silver', 'Perro', 3, 750, true, null, null);  
-  final cliente1 = Cliente(1, 'Coraima', 'coraima@example.com', null, null);  
-  final pedido1 = Pedido(1, cliente1, mascota1, DateTime.now());
+  final mascota1 = Mascota(1, 'Silver', 'Perro', 3, 750, true, null, null);
+  final cliente1 = Cliente(1, 'Coraima', 'coraima@example.com', null, null);
+  final pedido1 = Pedido(1, cliente1, mascota1, null, DateTime.now());
 
   // Prints
   print('=== INFORMACIÓN CON PRINT ===');
@@ -41,10 +42,10 @@ void main() async {
   print('\n=========== CLASE 03 ===========');
   // Creación de funciones de cálculo
   final ventaService = VentaService();
-  
+
   var calculo1 = ventaService.calcularDescuento(100);
   var calculo2 = ventaService.calcularDescuento(100, porcentaje: 0.2);
- 
+
   print('=== RESULTADOS ===');
   print('Precio de 100 con descuento de 10: $calculo1 €');
   print('Precio de 100 con descuento de 20: $calculo2 €');
@@ -62,7 +63,7 @@ void main() async {
     Perro('Toby', 2),
     Pez('Nemo', 1),
     Gato('Nieves', 3),
-    Ave('Piolin', 5)
+    Ave('Piolin', 5),
   ];
 
   for (final animal in animales) {
@@ -76,7 +77,7 @@ void main() async {
   } else if (animales[2] is Perro) {
     print('Es un perro');
   } else if (animales[2] is Animal) {
-   print('Es Ave o Pez');
+    print('Es Ave o Pez');
   }
 
   // Listados de mascotas
@@ -84,7 +85,7 @@ void main() async {
     Mascota(1, 'Toby', 'Perro', 2, 500, true, null, null),
     Mascota(2, 'Luna', 'Gato', 1, 300, true, null, null),
     Mascota(3, 'Nemo', 'Pez', 1, 25, true, null, null),
-  ]; 
+  ];
 
   // Busqueda segura
   try {
@@ -99,31 +100,25 @@ void main() async {
   // Transformación de datos (map)
   var nombres = catalogo.map((m) => m.nombre).toList();
   var nombres2 = perros.map((m) => m.edad).toList();
-  
+
   // Ordenamiento (sort)
-  catalogo.sort((a,b) => a.edad.compareTo(b.edad));
+  catalogo.sort((a, b) => a.edad.compareTo(b.edad));
   print('\n$catalogo');
 
   // Manejo de Conjuntos (Set<String>)
-  Set<String>nombresCatalogo = {
-    'Toby', 'Nemo', 'Piolin' 
-  };
+  Set<String> nombresCatalogo = {'Toby', 'Nemo', 'Piolin'};
 
   nombresCatalogo.add('Coco');
-  Set<String> conj2={'Tom', 'Billy'};
+  Set<String> conj2 = {'Tom', 'Billy'};
   nombresCatalogo.addAll(conj2);
   nombresCatalogo.contains('Coco');
 
   print('\n=========== CLASE 05 ===========');
-  Map<String, int> stock = {
-    'Pienso': 50,
-    'Juguete': 30,
-    'Correa': 15
-  };
+  Map<String, int> stock = {'Pienso': 50, 'Juguete': 30, 'Correa': 15};
 
   stock['Penso'] = 40;
   stock.containsKey('Juguete');
-  
+
   print('Map stock:');
   print(stock.toString());
   print(stock.keys.toString());
@@ -133,7 +128,10 @@ void main() async {
   catalogo.every((m) => m.disponible);
 
   print('\nFold: ');
-  var total = catalogo.fold<double>(0, (acum, mascota1) => acum + mascota1.precio);
+  var total = catalogo.fold<double>(
+    0,
+    (acum, mascota1) => acum + mascota1.precio,
+  );
   print(total);
 
   // NULL SAFETY
@@ -142,7 +140,7 @@ void main() async {
   nombre = 'Monica';
   nombre = null;
   print(nombre);
-  
+
   var cliente = Cliente(1, 'Fermin', 'fermin@gmail.com', '+34000000000', null);
   print(cliente.direccion?.length);
 
@@ -150,14 +148,18 @@ void main() async {
   print('Telefono de cliente: ${cliente.telefono ?? 'Sin telefono'}');
 
   print('\n=========== CLASE 06 ===========');
-  // Metodos en precio_extension.dart
+  // Metodos en extension.dart
   print('Convertir a .toEuro(): ${mascota1.precio.toEuro()}');
   print('Convertir a .capitalizar(): ${'olga m.'.capitalizar()}');
-  print('Convertir a .capitalizar(): ${'olga m.'.split(' ').map((m) => m.capitalizar())}');
+  print(
+    'Convertir a .capitalizar(): ${'olga m.'.split(' ').map((m) => m.capitalizar())}',
+  );
   print('Convertir a .formatoSimple(): ${DateTime.now().formatoSimple()}');
   print('Convertir a .esCara(): ${mascota1.esCara()}');
   print('Convertir a .resumen(): ${mascota1.resumen()}');
-  print('Convertir a .aplicarDescuento(): ${mascota1.precio.aplicarDescuento(10)}');
+  print(
+    'Convertir a .aplicarDescuento(): ${mascota1.precio.aplicarDescuento(10)}',
+  );
 
   // Class caja.dart
   var caja1 = Caja<int>(1);
@@ -168,6 +170,26 @@ void main() async {
   // Class repository.dart
   final mascotaRepository = Repository<Mascota>();
   mascotaRepository.add(mascota1);
-  print('Mostrar contenido mascotaRepository: ${mascotaRepository.getAll().toString()}');
-  
+  print(
+    'Mostrar contenido mascotaRepository: ${mascotaRepository.getAll().toString()}',
+  );
+
+  print('\n=========== CLASE 07 ===========');
+  // Class par.dart
+  final asignaturas = Par<String, double>('Fermin', 0.0);
+  print('Mostrar contenido de par.dart:');
+  print(asignaturas);
+
+  // Iterable iterable.dart
+  print('\nLista de numeros de iterable.dart:');
+  for (final num in numeros()) {
+    print(num);
+  }
+  print('\nInforme precios de iterable.dart: ${informePrecios(catalogo)}');
+  print('\nEvento de iterable.dart:');
+  await for (final evento in eventos()) {
+    print(evento);
+  }
+
+  print('\n=========== CLASE 07 ===========');
 }

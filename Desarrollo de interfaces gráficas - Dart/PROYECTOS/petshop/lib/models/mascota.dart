@@ -1,9 +1,9 @@
+import 'package:petshop/models/entidad.dart';
 import 'package:petshop/services/venta_service.dart';
 
-class Mascota {
+class Mascota extends Entidad {
 
   // Atributos privados
-  int _id;
   String _nombre;
   String _especie;
   int _edad;
@@ -15,7 +15,7 @@ class Mascota {
   // Constructores
   
   Mascota(
-    this._id,
+    super.id,
     this._nombre,
     this._especie,
     this._edad,
@@ -25,10 +25,10 @@ class Mascota {
     this._observaciones
   );
   
-  Mascota.vacio() : _id = 0, _nombre = '', _especie = '', _edad = 0, _precio = 0.0, _disponible = false, _descuento = null, _observaciones = null;
+  Mascota.vacio(super.id) : _nombre = '', _especie = '', _edad = 0, _precio = 0.0, _disponible = false, _descuento = null, _observaciones = null;
 
   //Getters
-  int get id => _id;
+  int get id => super.id;
   String get nombre => _nombre;
   String get especie => _especie;
   int get edad => _edad;
@@ -38,7 +38,7 @@ class Mascota {
   String? get getObservaciones => _observaciones;
 
   //Setters
-  set id(int valor) {if (valor > 0) _id = valor;}
+  set id(int valor) {if (valor > 0) super.id = valor;}
   set nombre(String valor) {if (valor.isNotEmpty) _nombre = valor;}
   set especie(String valor) {if (valor.isNotEmpty) _especie = valor;}
   set edad(int valor) {if (valor >= 0) _edad = valor;}
