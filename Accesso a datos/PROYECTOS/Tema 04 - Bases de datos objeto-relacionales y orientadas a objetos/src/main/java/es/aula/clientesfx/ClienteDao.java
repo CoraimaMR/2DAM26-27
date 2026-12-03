@@ -94,28 +94,74 @@ public final class ClienteDao implements ClienteRepository {
     }
 
     @Override public boolean actualizarContacto(long id,String email,List<String> telefonos) throws SQLException {
-        // TODO 3: actualizar email y enviar el array de teléfonos
-        throw new SQLException("Pendiente de implementar: actualizarContacto (paso 3)", "0A000");
+        String sql = """
+                UPDATE public.cliente
+                SET email = ?,
+                    telefonos = ?
+                WHERE id = ?
+                """;
+        try (Connection conexion = Conexion.abrir();
+             PreparedStatement ps = conexion.prepareStatement(sql)) {
+            java.sql.Array arraySql =
+                    conexion.createArrayOf(
+                            "text",
+                            telefonos.toArray()
+                    );
+            try {
+                ps.setString(1, email);
+                ps.setArray(2, arraySql);
+                ps.setLong(3, id);
+                int filas = ps.executeUpdate();
+                return filas == 1;
+            } finally {
+                arraySql.free();
+            }
+        }
     }
 
     @Override public boolean eliminar(long id) throws SQLException {
-        try (Connection c=Conexion.abrir(); PreparedStatement ps=c.prepareStatement("DELETE FROM public.cliente WHERE id=?")) {
-            ps.setLong(1,id); return ps.executeUpdate()==1;
+        try (Connection c = Conexion.abrir();
+             PreparedStatement ps = c.prepareStatement(
+                     "DELETE FROM public.cliente WHERE id=?"
+             )) {
+            ps.setLong(1, id);
+            return ps.executeUpdate() == 1;
         }
     }
 
     @Override public void cambiarCiudad(long id,String ciudad) throws SQLException {
-        // TODO 4: llamar al procedimiento con CallableStatement
-        throw new SQLException("Pendiente de implementar: cambiarCiudad (paso 4)", "0A000");
+        String sql = "{call public.cambiar_ciudad(?, ?)}";
+        try (Connection conexion = Conexion.abrir();
+             CallableStatement cs = conexion.prepareCall(sql)) {
+            cs.setLong(1, id);
+            cs.setString(2, ciudad);
+            cs.execute();
+        }
     }
 
     @Override public boolean cambiarPreferencias(long id,String json) throws SQLException {
-        // TODO 5: enviar JSON con cast a jsonb
-        throw new SQLException("Pendiente de implementar: cambiarPreferencias (paso 5)", "0A000");
+        String sql = """
+                UPDATE public.cliente
+                SET preferencias = ?::jsonb
+                WHERE id = ?
+                """;
+        try (Connection conexion = Conexion.abrir();
+             PreparedStatement ps = conexion.prepareStatement(sql)) {
+            ps.setString(1, json);
+            ps.setLong(2, id);
+            int filas = ps.executeUpdate();
+            return filas == 1;
+        }
     }
 
     @Override public long total() throws SQLException {
-        // TODO 6: registrar y recuperar el parámetro de salida de la función
-        throw new SQLException("Pendiente de implementar: total (paso 6)", "0A000");
+        String sql = "{? = call public.total_clientes()}";
+        try (Connection conexion = Conexion.abrir();
+             CallableStatement cs = conexion.prepareCall(sql)) {
+            cs.registerOutParameter(1, Types.BIGINT);
+            cs.execute();
+            long totalClientes = cs.getLong(1);
+            return totalClientes;
+        }
     }
 }

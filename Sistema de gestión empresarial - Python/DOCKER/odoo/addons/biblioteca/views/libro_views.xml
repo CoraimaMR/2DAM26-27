@@ -1,0 +1,22 @@
+<record id="view_libro_list"
+        model="ir.ui.view">
+
+    <field name="name">
+        biblioteca.libro.list
+    </field>
+
+    <field name="model">
+        biblioteca.libro
+    </field>
+
+    <field name="arch" type="xml">
+
+        <list>
+            <field name="titulo"/>
+            <field name="autor"/>
+            <field name="paginas"/>
+        </list>
+
+    </field>
+
+</record>
