@@ -716,3 +716,14 @@ odoo.service.db.DatabaseExists: database 'postgres' already exists!
 2026-12-03 16:14:50,527 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 4 connections  
 2026-12-03 16:14:50,533 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
 2026-12-03 16:14:50,540 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-03 16:20:01,662 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-03 16:20:01,664 1 INFO ? odoo: Odoo version 19.0-20261123 
+2026-12-03 16:20:01,665 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-03 16:20:01,666 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-03 16:20:01,667 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-03 16:20:02,031 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-03 16:20:02,032 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-03 16:20:02,033 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-03 16:20:02,034 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-03 16:20:02,422 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-03 16:20:02,438 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on d55fdce0f5b8:8069 
