@@ -190,7 +190,4 @@ void main() async {
   await for (final evento in eventos()) {
     print(evento);
   }
-
-  print('\n=========== CLASE 07 ===========');
-  
 }

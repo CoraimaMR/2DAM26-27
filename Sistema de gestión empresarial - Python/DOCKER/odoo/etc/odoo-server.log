@@ -727,3 +727,8 @@ odoo.service.db.DatabaseExists: database 'postgres' already exists!
 2026-12-03 16:20:02,034 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
 2026-12-03 16:20:02,422 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
 2026-12-03 16:20:02,438 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on d55fdce0f5b8:8069 
+2026-12-03 16:28:16,034 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-03 16:28:16,035 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-03 16:28:16,040 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 3 connections  
+2026-12-03 16:28:16,043 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-03 16:28:16,051 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
