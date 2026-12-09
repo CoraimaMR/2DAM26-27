@@ -1,0 +1,10 @@
+<users>
+  <user name="admin" permission="admin"/>
+  <user name="tienda_app" permission="none">
+    <password algorithm="salted-sha256">
+      <salt>54c7e8027da50ae00fe3e87f4f3765df</salt>
+      <hash>fe799b7c8d7012d64378449314f0f85d531b5e1d9854ad6e63a6d119a298b588</hash>
+    </password>
+    <database pattern="tienda_ramiro_xml" permission="write"/>
+  </user>
+</users>

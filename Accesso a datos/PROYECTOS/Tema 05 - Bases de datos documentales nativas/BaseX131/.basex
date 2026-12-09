@@ -1,0 +1,3 @@
+# BaseX configuration: https://docs.basex.org/main/Options
+# Run SHOW OPTIONS to list all options and their current values.
+LANG = Spanish
