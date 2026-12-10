@@ -732,3 +732,171 @@ odoo.service.db.DatabaseExists: database 'postgres' already exists!
 2026-12-03 16:28:16,040 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 3 connections  
 2026-12-03 16:28:16,043 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
 2026-12-03 16:28:16,051 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-10 15:28:37,061 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-10 15:28:37,062 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-10 15:28:37,065 1 INFO ? odoo.sql_db: Connection to the database failed 
+2026-12-10 15:28:37,069 1 INFO ? odoo.sql_db: Connection to the database failed 
+2026-12-10 15:28:37,186 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-10 15:28:37,188 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-10 15:28:37,652 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 5 connections  
+2026-12-10 15:30:07,023 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-10 15:30:07,025 1 INFO ? odoo: Odoo version 19.0-20261203 
+2026-12-10 15:30:07,027 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-10 15:30:07,027 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-10 15:30:07,028 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-10 15:30:07,234 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-10 15:30:07,236 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-10 15:30:07,238 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-10 15:30:07,239 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-10 15:30:07,651 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-10 15:30:07,652 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on a1bb87ad0261:8069 
+2026-12-10 15:31:09,107 1 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2026-12-10 15:31:09,115 1 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-10 15:31:09,139 1 INFO odoo_db odoo.modules.loading: loading 30 modules... 
+2026-12-10 15:31:09,574 1 INFO odoo_db odoo.modules.loading: 30 modules loaded in 0.43s, 0 queries (+0 extra) 
+2026-12-10 15:31:09,755 1 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2026-12-10 15:31:09,879 1 INFO odoo_db odoo.registry: Registry loaded in 1.113s 
+2026-12-10 15:31:09,901 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2026-12-10 15:31:09,909 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Post scheduled messages' (7) starting 
+2026-12-10 15:31:10,224 1 INFO odoo_db odoo.addons.mail.models.mail_scheduled_message: Posting 0 scheduled messages 
+2026-12-10 15:31:10,278 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Post scheduled messages' (7) fully done (#loop 1; done 0; remaining 0; duration 0.37s) 
+2026-12-10 15:31:10,416 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-10 15:31:10,435 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-10 15:31:10,441 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: send web push notification' (9) starting 
+2026-12-10 15:31:10,461 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: send web push notification' (9) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-10 15:31:10,467 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Discuss: channel member unmute' (10) starting 
+2026-12-10 15:31:10,571 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Discuss: channel member unmute' (10) fully done (#loop 1; done 0; remaining 0; duration 0.10s) 
+2026-12-10 15:31:10,577 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Gamification: Goal Challenge Check' (12) starting 
+2026-12-10 15:31:10,869 1 INFO odoo_db odoo.addons.base.models.ir_attachment: filestore gc 16 checked, 7 removed 
+2026-12-10 15:31:10,903 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Gamification: Goal Challenge Check' (12) fully done (#loop 1; done 0; remaining 0; duration 0.33s) 
+2026-12-10 15:31:10,909 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'SMS: SMS Queue Manager' (14) starting 
+2026-12-10 15:31:10,931 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'SMS: SMS Queue Manager' (14) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-10 15:31:10,935 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Snailmail: process letters queue' (15) starting 
+2026-12-10 15:31:10,955 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Snailmail: process letters queue' (15) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-10 15:31:10,961 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-10 15:31:10,985 1 INFO odoo_db odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-10 15:31:11,004 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.04s) 
+2026-12-10 15:31:11,012 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Users: Notify About Unregistered Users' (11) starting 
+2026-12-10 15:31:11,079 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Users: Notify About Unregistered Users' (11) fully done (#loop 1; done 0; remaining 0; duration 0.07s) 
+2026-12-10 15:31:11,084 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) starting 
+2026-12-10 15:31:11,103 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-10 15:31:11,246 1 INFO odoo_db odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index 
+2026-12-10 15:31:11,308 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2026-12-10 15:31:11,341 1 INFO odoo_db odoo.models.unlink: User #1 deleted mail.presence records with IDs: [2] 
+2026-12-10 15:31:11,426 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2026-12-10 15:31:11,480 1 INFO odoo_db odoo.addons.base.models.res_users: GC'd 1 user log entries 
+2026-12-10 15:31:11,605 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2026-12-10 15:31:11,611 1 INFO odoo_db odoo.addons.sms.models.sms_sms: GC'd 0 sms marked for deletion 
+2026-12-10 15:31:11,618 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.cron.progress records with IDs: [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30] 
+2026-12-10 15:31:11,653 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2026-12-10 15:31:11,669 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 0; remaining 0; duration 1.77s) 
+2026-12-10 15:33:12,132 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-10 15:33:12,133 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-10 15:33:12,383 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 8 connections  
+2026-12-10 15:33:12,390 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-10 15:33:12,395 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-10 15:34:02,688 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-10 15:34:02,692 1 INFO ? odoo: Odoo version 19.0-20261203 
+2026-12-10 15:34:02,696 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-10 15:34:02,698 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-10 15:34:02,698 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-10 15:34:03,062 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-10 15:34:03,064 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-10 15:34:03,065 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-10 15:34:03,066 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-10 15:34:05,938 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-10 15:34:05,949 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on a1bb87ad0261:8069 
+2026-12-10 15:34:50,890 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-10 15:34:50,891 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-10 15:34:51,986 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections  
+2026-12-10 15:34:51,990 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-10 15:34:51,998 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-10 15:35:21,039 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-10 15:35:21,043 1 INFO ? odoo: Odoo version 19.0-20261203 
+2026-12-10 15:35:21,044 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-10 15:35:21,046 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-10 15:35:21,047 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-10 15:35:21,246 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-10 15:35:21,248 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-10 15:35:21,249 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-10 15:35:21,250 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-10 15:35:21,557 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-10 15:35:21,565 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on a1bb87ad0261:8069 
+2026-12-10 15:37:04,222 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-10 15:37:04,223 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-10 15:37:04,689 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 3 connections  
+2026-12-10 15:37:04,695 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-10 15:37:04,700 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-10 15:39:50,113 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-10 15:39:50,115 1 INFO ? odoo: Odoo version 19.0-20261203 
+2026-12-10 15:39:50,117 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-10 15:39:50,117 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-10 15:39:50,118 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-10 15:39:50,317 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-10 15:39:50,319 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-10 15:39:50,320 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-10 15:39:50,321 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-10 15:39:50,650 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-10 15:39:50,666 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on a1bb87ad0261:8069 
+2026-12-10 15:39:53,048 1 INFO ? odoo.modules.loading: loading 1 modules... 
+2026-12-10 15:39:53,051 1 INFO ? odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-10 15:39:53,068 1 INFO ? odoo.modules.loading: loading 30 modules... 
+2026-12-10 15:39:53,362 1 INFO ? odoo.modules.loading: 30 modules loaded in 0.29s, 0 queries (+0 extra) 
+2026-12-10 15:39:53,430 1 INFO ? odoo.modules.loading: Modules loaded. 
+2026-12-10 15:39:53,463 1 INFO ? odoo.registry: Registry loaded in 0.632s 
+2026-12-10 15:39:53,465 1 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-12-10 15:39:53,570 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:53] "GET / HTTP/1.1" 303 - 31 0.237 0.510
+2026-12-10 15:39:54,407 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:54] "GET /odoo HTTP/1.1" 200 - 78 0.136 0.698
+2026-12-10 15:39:54,540 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:54] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 12 0.040 0.078
+2026-12-10 15:39:54,553 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:54] "GET /web/webclient/load_menus HTTP/1.1" 200 - 14 0.059 0.075
+2026-12-10 15:39:55,522 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/603feac/web.assets_web.min.css (id:87) 
+2026-12-10 15:39:55,527 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [81] (matching /web/assets/_______/web.assets_web.min.css) because it was replaced with /web/assets/603feac/web.assets_web.min.css 
+2026-12-10 15:39:55,649 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:55] "GET /web/assets/603feac/web.assets_web.min.css HTTP/1.1" 200 - 17 0.112 1.120
+2026-12-10 15:39:56,874 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/0be7d11/web.assets_web_print.min.css (id:88) 
+2026-12-10 15:39:56,883 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [82] (matching /web/assets/_______/web.assets_web_print.min.css) because it was replaced with /web/assets/0be7d11/web.assets_web_print.min.css 
+2026-12-10 15:39:56,939 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:56] "GET /web/assets/0be7d11/web.assets_web_print.min.css HTTP/1.1" 200 - 10 0.038 1.153
+2026-12-10 15:39:57,471 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/ad87707/web.assets_web.min.js (id:89) 
+2026-12-10 15:39:57,473 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [83] (matching /web/assets/_______/web.assets_web.min.js) because it was replaced with /web/assets/ad87707/web.assets_web.min.js 
+2026-12-10 15:39:58,785 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:58] "GET /web/assets/ad87707/web.assets_web.min.js HTTP/1.1" 200 - 13 0.039 4.328
+2026-12-10 15:39:59,061 1 INFO ? werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/static/img/favicon.ico HTTP/1.1" 200 - 0 0.000 0.007
+2026-12-10 15:39:59,061 1 INFO ? werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/static/img/odoo-icon-192x192.png HTTP/1.1" 200 - 0 0.000 0.007
+2026-12-10 15:39:59,232 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/bundle/web_tour.interactive?lang=es_ES HTTP/1.1" 200 - 3 0.040 0.122
+2026-12-10 15:39:59,240 1 INFO ? werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/static/lib/odoo_ui_icons/fonts/odoo_ui_icons.woff2 HTTP/1.1" 200 - 0 0.000 0.013
+2026-12-10 15:39:59,265 1 INFO ? werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/static/src/libs/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0 HTTP/1.1" 200 - 0 0.000 0.023
+2026-12-10 15:39:59,292 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "POST /web/action/load HTTP/1.1" 200 - 6 0.041 0.026
+2026-12-10 15:39:59,305 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.051 0.029
+2026-12-10 15:39:59,318 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/5dddc34/bus.websocket_worker_assets.min.js (id:90) 
+2026-12-10 15:39:59,325 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [84] (matching /web/assets/_______/bus.websocket_worker_assets.min.js) because it was replaced with /web/assets/5dddc34/bus.websocket_worker_assets.min.js 
+2026-12-10 15:39:59,424 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 10 0.058 0.294
+2026-12-10 15:39:59,528 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "POST /mail/data HTTP/1.1" 200 - 20 0.229 0.047
+2026-12-10 15:39:59,612 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.000 0.148
+2026-12-10 15:39:59,676 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/53051c2/web_tour.interactive.min.js (id:91) 
+2026-12-10 15:39:59,685 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [85] (matching /web/assets/_______/web_tour.interactive.min.js) because it was replaced with /web/assets/53051c2/web_tour.interactive.min.js 
+2026-12-10 15:39:59,686 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "POST /mail/data HTTP/1.1" 200 - 43 0.355 0.056
+2026-12-10 15:39:59,732 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/webclient/translations?hash=8c471559210694e46abfd368a3f55cfddb6941f9&lang=es_ES HTTP/1.1" 200 - 2 0.001 0.672
+2026-12-10 15:39:59,740 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/assets/53051c2/web_tour.interactive.min.js HTTP/1.1" 200 - 10 0.066 0.375
+2026-12-10 15:39:59,813 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "POST /discuss/channel/messages HTTP/1.1" 200 - 25 0.029 0.015
+2026-12-10 15:39:59,843 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:39:59] "GET /web/bundle/web.assets_emoji?lang=es_ES HTTP/1.1" 200 - 2 0.001 0.007
+2026-12-10 15:39:59,952 1 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2026-12-10 15:40:00,032 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Generating a new asset bundle attachment /web/assets/cdc13d4/web.assets_emoji.min.js (id:92) 
+2026-12-10 15:40:00,034 1 INFO odoo_db odoo.addons.base.models.assetsbundle: Deleting attachments [86] (matching /web/assets/_______/web.assets_emoji.min.js) because it was replaced with /web/assets/cdc13d4/web.assets_emoji.min.js 
+2026-12-10 15:40:00,059 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:00] "GET /web/assets/cdc13d4/web.assets_emoji.min.js HTTP/1.1" 200 - 10 0.003 0.202
+2026-12-10 15:40:01,404 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:01] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.006
+2026-12-10 15:40:02,787 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/action/load HTTP/1.1" 200 - 10 0.033 0.013
+2026-12-10 15:40:02,792 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 5 0.014 0.012
+2026-12-10 15:40:02,798 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.011
+2026-12-10 15:40:02,828 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.001 0.011
+2026-12-10 15:40:02,831 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 42 0.047 0.017
+2026-12-10 15:40:02,849 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 40 0.048 0.042
+2026-12-10 15:40:02,910 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:02] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.018 0.121
+2026-12-10 15:40:05,049 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:05] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 39 0.015 0.011
+2026-12-10 15:40:05,072 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:05] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.007 0.043
+2026-12-10 15:40:05,097 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:05] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.001 0.006
+2026-12-10 15:40:11,269 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:11] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.003 0.012
+2026-12-10 15:40:11,280 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:11] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 39 0.015 0.017
+2026-12-10 15:40:11,284 1 INFO odoo_db werkzeug: 172.18.0.1 - - [10/Dec/2026 15:40:11] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.001 0.008
+2026-12-10 15:40:55,107 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-10 15:40:55,108 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-10 15:40:55,329 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 8 connections  
+2026-12-10 15:40:55,337 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
+2026-12-10 15:40:55,340 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
