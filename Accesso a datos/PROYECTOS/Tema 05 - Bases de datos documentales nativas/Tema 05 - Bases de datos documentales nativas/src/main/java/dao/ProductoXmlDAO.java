@@ -28,20 +28,34 @@ public class ProductoXmlDAO {
         // TODO 2: abrir una sesión y una ClientQuery con try-with-resources.
         // Recorrer los parámetros y vincular cada uno mediante bind(nombre, valor, tipo).
         // Ejecutar la consulta y devolver el resultado textual.
-        throw new UnsupportedOperationException("TODO 2: ejecutar XQuery");
+        try(ClientSession sesion =  ConexionXML.abrir();
+            ClientQuery consulta = sesion.query(xquery)){
+            for (Param p: parametros){
+                consulta.bind(
+                        p.nombre(),
+                        p.valor(),
+                        p.tipo()
+                );
+            }
+            return consulta.execute();
+        }
     }
 
     public int comprobarConexion() throws IOException {
         // TODO 3: construir una consulta count() sobre RUTA y sus productos.
         // Ejecutarla y convertir el resultado a int.
-        return Integer.parseInt(ejecutar("count("+ RUTA + "producto"));
+        String xquery = "count(" + RUTA + "/producto)";
+        String resultado = ejecutar(xquery);
+        return Integer.parseInt(resultado.trim());
     }
 
     public List<Producto> listar() throws IOException {
         // TODO 4: seleccionar los nodos producto de RUTA.
         // Envolver el resultado en un único elemento productos mediante XQuery.
         // Ejecutar y transformar el XML con convertirProductos.
-        throw new UnsupportedOperationException("TODO 4: listar");
+        String xquery = "<productos>{" + RUTA + "/producto" + "}</productos>";
+        String xml = ejecutar(xquery);
+        return convertirProductos(xml);
     }
 
     public List<Producto> buscarPorNombre(String nombre) throws IOException {
@@ -66,14 +80,25 @@ public class ProductoXmlDAO {
             fabrica.setAttribute(XMLConstants.ACCESS_EXTERNAL_DTD, "");
             fabrica.setAttribute(XMLConstants.ACCESS_EXTERNAL_SCHEMA, "");
             fabrica.setExpandEntityReferences(false);
-            Document doc = fabrica.newDocumentBuilder().parse(new InputSource(new StringReader(xml)));
             // TODO 7: obtener los nodos producto, recorrerlos y crear una lista.
             // Leer el atributo id y los elementos nombre, precio y stock.
             // Usar valor(), Integer.parseInt y BigDecimal; devolver la lista.
+            Document doc = fabrica.newDocumentBuilder().parse(new InputSource(new StringReader(xml)));
+            NodeList nodos = doc.getElementsByTagName("producto");
+            List<Producto> productos = new ArrayList<>();
+            for (int i = 0;  i< nodos.getLength(); i++){
+                Element elemento = (Element) nodos.item(i);
+                int id = Integer.parseInt(elemento.getAttribute("id"));
+                String nombre = valor(elemento, "nombre");
+                BigDecimal precio = new BigDecimal(valor(elemento, "precio"));
+                int stock = Integer.parseInt(valor(elemento, "stock"));
+                Producto producto = new Producto(id, nombre,precio,stock);
+                productos.add(producto);
+            }
+            return productos;
         } catch (Exception e) {
             throw new IOException("Error interpretando XML", e);
         }
-        throw new UnsupportedOperationException("TODO 7: transformar XML");
     }
 
     private String valor(Element e, String etiqueta) {

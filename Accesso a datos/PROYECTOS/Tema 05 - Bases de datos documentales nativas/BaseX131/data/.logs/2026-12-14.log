@@ -1,0 +1,24 @@
+19:41:57.704	SERVER	admin	OK	El servidor ha arrancado (puerto: 1984).		
+19:45:01.549	127.0.0.1:54977	tienda_app	REQUEST	OPEN tienda_ramiro_xml	39.17 ms	
+19:45:01.782	127.0.0.1:54977	tienda_app	OK	La Base de Datos 'tienda_ramiro_xml' se ha abierto en 217.33 ms.	232.69 ms	
+19:45:13.242	127.0.0.1:54977	tienda_app	REQUEST	LIST tienda_ramiro_xml	1.00 ms	
+19:45:13.268	127.0.0.1:54977	tienda_app	OK		26.09 ms	
+19:59:06.299	127.0.0.1:59044	tienda_app	OK	QUERY[0] count(db:get('tienda_ramiro_xml','catalogo/productos.xml')/productos/producto)	4.13 ms	
+19:59:08.966	127.0.0.1:59044	tienda_app	OK	EXEC[0]	2666.14 ms	
+19:59:08.968	127.0.0.1:59044	tienda_app	OK	CLOSE[0]	0.34 ms	
+20:17:02.623	SERVER	admin	ERROR	El servidor está ejecutándose o el permiso fue denegado.		
+20:19:13.167	SERVER	admin	OK	El servidor ha arrancado (puerto: 1984).		
+20:19:33.066	127.0.0.1:60555	admin	ERROR	Acceso denegado: �tienda_app.	35.88 ms	
+20:20:08.608	127.0.0.1:60556	tienda_app	REQUEST	XQUERY db:get("tienda_ramiro_xml", "catalogo/productos.xml")	43.41 ms	
+20:20:09.547	127.0.0.1:60556	tienda_app	OK	Consulta ejecutada en 884.55 ms.	939.31 ms	
+20:20:22.696	127.0.0.1:60556	tienda_app	REQUEST	XQUERY <productos>{db:get("tienda_ramiro_xml", "catalogo/productos.xml")/productos/producto}</productos>	1.17 ms	
+20:20:22.761	127.0.0.1:60556	tienda_app	OK	Consulta ejecutada en 62.98 ms.	65.19 ms	
+20:44:43.836	127.0.0.1:57156	tienda_app	OK	QUERY[0] <productos>{db:get('tienda_ramiro_xml','catalogo/productos.xml')/productos/producto}</productos>	2.58 ms	
+20:44:43.888	127.0.0.1:57156	tienda_app	OK	EXEC[0]	50.98 ms	
+20:44:43.889	127.0.0.1:57156	tienda_app	OK	CLOSE[0]	0.28 ms	
+20:46:36.703	127.0.0.1:55841	tienda_app	OK	QUERY[0] count(db:get('tienda_ramiro_xml','catalogo/productos.xml')/productos/producto)	0.37 ms	
+20:46:36.732	127.0.0.1:55841	tienda_app	OK	EXEC[0]	27.51 ms	
+20:46:36.733	127.0.0.1:55841	tienda_app	OK	CLOSE[0]	0.35 ms	
+20:46:36.738	127.0.0.1:55842	tienda_app	OK	QUERY[0] <productos>{db:get('tienda_ramiro_xml','catalogo/productos.xml')/productos/producto}</productos>	0.29 ms	
+20:46:36.768	127.0.0.1:55842	tienda_app	OK	EXEC[0]	28.89 ms	
+20:46:36.768	127.0.0.1:55842	tienda_app	OK	CLOSE[0]	0.22 ms	

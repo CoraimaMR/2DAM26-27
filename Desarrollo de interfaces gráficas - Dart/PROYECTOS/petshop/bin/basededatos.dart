@@ -32,10 +32,26 @@ Future<void>listarMacostas() async{
   print(mascotas);
 }
 
-Future<List<Mascota>>obtenerMascota() async{
+// Future<List<Mascota>>obtenerMascota() async{
+//   final datos = await supabase.from('mascotas').select().limit(10);
+//   return datos.map<Mascota>((m){
+//     return Mascota(m["id"],m["nombre"],m["especie"], m["edad"], (m["precio"] as num).toDouble(), true, null);
+//   }).toList();
+// }
+
+Future<List<Mascota>> obtenerMascota() async {
   final datos = await supabase.from('mascotas').select().limit(10);
-  return datos.map<Mascota>((m){
-    return Mascota(m["id"],m["nombre"],m["especie"], m["edad"], (m["precio"] as num).toDouble(), true, null);
+  return datos.map<Mascota>((m) {
+    return Mascota(
+      m["id"],
+      m["nombre"],
+      m["especie"],
+      m["edad"],
+      (m["precio"] as num).toDouble(),
+      m["disponible"] as bool,
+      null,
+      null,
+    );
   }).toList();
 }
 
