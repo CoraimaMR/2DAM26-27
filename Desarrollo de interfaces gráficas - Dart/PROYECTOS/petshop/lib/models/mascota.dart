@@ -67,6 +67,6 @@ Precio final: ${ventaService.calcularDescuento(precio)} €
     
     @override
     String toString(){
-      return '$_nombre ($_especie)';
+      return '$_nombre ($_especie)${_observaciones == null ? '' : ' - $_observaciones'}';
     }
 }

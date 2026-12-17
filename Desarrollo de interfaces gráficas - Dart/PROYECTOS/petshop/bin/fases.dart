@@ -1,4 +1,5 @@
 import 'dart:io';
+import 'dart:isolate';
 import 'package:petshop/database/supabase_client.dart';
 import 'package:petshop/extensions/extension.dart';
 import 'package:petshop/models/animal.dart';
@@ -8,12 +9,16 @@ import 'package:petshop/models/catalogo.dart';
 import 'package:petshop/models/cliente.dart';
 import 'package:petshop/models/conejo.dart';
 import 'package:petshop/models/gato.dart';
+import 'package:petshop/models/iterable.dart';
 import 'package:petshop/models/mascota.dart';
 import 'package:petshop/models/par.dart';
 import 'package:petshop/models/pedido.dart';
 import 'package:petshop/models/perro.dart';
 import 'package:petshop/models/pez.dart';
+import 'package:petshop/repositories/mascotas_repository.dart';
+import 'package:petshop/repositories/petshop_repository.dart';
 import 'package:petshop/repositories/repository.dart';
+import 'package:petshop/services/estadisticas_service.dart';
 import 'package:petshop/services/venta_service.dart';
 
 void main() async {
@@ -233,6 +238,93 @@ void main() async {
     '${mascotasRepository.getAll().length}',
   );
 
-  print('\n=========== FASE 08:  ===========');
+  print('\n=========== FASE 08: GENERATORS ===========');
+  print('Catálogo completo:');
+  for (final mascota in catalogoCompleto(listaMascotas)) {
+    print('${mascota.nombre} (${mascota.especie})');
+  }
 
+  print('\nMascotas disponibles:');
+  for (final mascota in mascotasDisponibles(listaMascotas)) {
+    print(mascota.nombre);
+  }
+
+  print('\nMascotas premium (más de 300 €):');
+  for (final mascota in mascotasPremium(listaMascotas)) {
+    print('${mascota.nombre}: ${mascota.precio} €');
+  }
+
+  print('\nInforme de precios:');
+  for (final linea in informePrecios(listaMascotas)) {
+    print(linea);
+  }
+
+  print('\nInforme de clientes:');
+  for (final linea in informeClientes(clientes)) {
+    print(linea);
+  }
+
+  print('\nInforme de pedidos:');
+  for (final linea in informePedidos([pedido])) {
+    print(linea);
+  }
+
+  print('\nVentas en tiempo real:');
+  await for (final venta in ventasTiempoReal()) {
+    print(venta);
+  }
+
+  print('\n=========== FASE 09: ASINCRONÍA ===========');
+  print(
+    'CRUD de mascotas disponible en MascotasRepository; '
+    'no se ejecutan escrituras automáticamente.',
+  );
+  try {
+    final (mascotasSupabase, clientesSupabase, pedidosSupabase) =
+        await PetShopRepository.cargarDatosConcurrentemente();
+    print(
+      'Datos cargados en paralelo: ${mascotasSupabase.length} mascotas, '
+      '${clientesSupabase.length} clientes y ${pedidosSupabase.length} pedidos.',
+    );
+  } catch (error) {
+    print('Error al cargar los datos de Supabase en paralelo: $error');
+  }
+
+  print('\n=========== FASE 10: REPOSITORY ASÍNCRONO ===========');
+  print(
+    'MascotasRepository ya ofrece insertarMascota(), '
+    'obtenerListadoMascota(), actualizarPrecio() y eliminarMascota(). '
+    'Las operaciones de escritura no se ejecutan automáticamente.',
+  );
+  try {
+    final mascotasDesdeRepository =
+        await MascotasRepository.obtenerListadoMascota(1000);
+    print(
+      'Mascotas obtenidas mediante MascotasRepository: '
+      '${mascotasDesdeRepository.length}',
+    );
+  } catch (error) {
+    print('Error al obtener mascotas desde MascotasRepository: $error');
+  }
+
+  print('\n=========== FASE 11: ISOLATES Y ESTADÍSTICAS ===========');
+  final estadisticasService = EstadisticasService();
+  final resultadosEstadisticas = await Future.wait([
+    estadisticasService.calcularValorTotal(listaMascotas),
+    estadisticasService.calcularPrecioMedio(listaMascotas),
+    estadisticasService.calcularStockTotal([10, 20, 30, 40]),
+  ]);
+  print('Valor total del catálogo: ${resultadosEstadisticas[0]} €');
+  print('Precio medio: ${resultadosEstadisticas[1]} €');
+  print('Stock total: ${resultadosEstadisticas[2]}');
+
+  final estadisticasMillon = await estadisticasService
+      .calcularEstadisticasMillonMascotas();
+  print('Estadísticas de 1.000.000 mascotas: $estadisticasMillon');
+
+  final puertoDeEntrada = ReceivePort();
+  final mensajeDeProgreso = puertoDeEntrada.first;
+  await Isolate.spawn(enviarMensajeDeProgreso, puertoDeEntrada.sendPort);
+  print(await mensajeDeProgreso);
+  puertoDeEntrada.close();
 }
