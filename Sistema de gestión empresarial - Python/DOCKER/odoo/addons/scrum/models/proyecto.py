@@ -1,9 +1,9 @@
-from docutils.nodes import ValidationError
-from odoo import models,fields
+from odoo import models, fields, api
+from odoo.exceptions import ValidationError
 
 class Proyecto(models.Model):
-    _nombre = 'scrum.proyecto'
-    _descripcion = 'Proyecto SRUM'
+    _name = 'scrum.proyecto'
+    _description = 'Proyecto SCRUM'
 
     nombre = fields.Char(
         string='Nombre',
@@ -25,14 +25,13 @@ class Proyecto(models.Model):
 
     total_sprints = fields.Integer(compute='_compute_total_sprints', string='Total Sprints')
 
-
     @api.depends('sprint_ids')
     def _compute_total_sprints(self):
         for proyecto in self:
-            proyecto.total_sprints = len(proyecto.sprints_ids)
+            proyecto.total_sprints = len(proyecto.sprint_ids)
 
     @api.constrains('fecha_inicio', 'fecha_fin')
     def _check_fechas(self):
         for proyecto in self:
             if proyecto.fecha_inicio and proyecto.fecha_fin and proyecto.fecha_inicio > proyecto.fecha_fin:
-                raise ValidationError('La fecha de fin de proyecto no puede ser mayor a la fecha de inicio.')
+                raise ValidationError('La fecha de fin de proyecto no puede ser anterior a la fecha de inicio.')

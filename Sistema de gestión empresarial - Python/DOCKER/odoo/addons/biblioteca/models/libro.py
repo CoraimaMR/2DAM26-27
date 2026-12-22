@@ -8,4 +8,4 @@ class Libro(models.Model):
     titulo = fields.Char(string='Título',required=True)
     autor = fields.Char(string='Autor')
     paginas = fields.Integer(string='Páginas')
-    disponible = fields.Boolean(string='Disponible',default=Tru)
+    disponible = fields.Boolean(string='Disponible', default=True)

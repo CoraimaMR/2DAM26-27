@@ -15,4 +15,7 @@
     ],
     'installable': True,
     'application': True,
+        'demo': [
+        'demo/demo.xml',
+    ],
 }

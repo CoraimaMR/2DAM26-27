@@ -1,20 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
+    <!-- Vista Lista de Proyectos -->
+    <record id="view_scrum_proyecto_list" model="ir.ui.view">
+        <field name="name">scrum.proyecto.list</field>
+        <field name="model">scrum.proyecto</field>
+        <field name="arch" type="xml">
+            <list string="Proyectos">
+                <field name="nombre"/>
+                <field name="descripcion"/>
+                <field name="fecha_inicio"/>
+                <field name="fecha_fin"/>
+                <field name="total_sprints"/>
+            </list>
+        </field>
+    </record>
 
-<record id="view_scrum_proyecto_list" model="ir.ui.view">
-    <field name="name">scrum.proyecto.list</field>
-    <field name="model">scrum.proyecto</field>
-    <field name="arch" type="xml">
-        <list>
-            <field name="nombre"></field>
-            <field name="descripcion"></field>
-            <field name="fecha_inicio"></field>
-            <field name="fecha_fin"></field>
-            <field name="total_sprints"></field>
-        </list>
-    </field>
-</record>
+    <!-- Vista Formulario de Proyectos -->
+    <record id="view_scrum_proyecto_form" model="ir.ui.view">
+        <field name="name">scrum.proyecto.form</field>
+        <field name="model">scrum.proyecto</field>
+        <field name="arch" type="xml">
+            <form string="Proyecto">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="nombre" placeholder="Nombre del Proyecto..."/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="fecha_inicio"/>
+                            <field name="fecha_fin"/>
+                        </group>
+                        <group>
+                            <field name="total_sprints"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="descripcion" placeholder="Descripción del proyecto..."/>
+                    </group>
+                    <notebook>
+                        <page string="Sprints">
+                            <field name="sprint_ids">
+                                <list editable="bottom">
+                                    <field name="nombre"/>
+                                    <field name="fecha_inicio"/>
+                                    <field name="fecha_fin"/>
+                                    <field name="estado"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
 
-    <!-- FORM CREAR PROYECTO-->
-    <!-- llamar ventana padre-->
+    <!-- Acción de Ventana -->
+    <record id="action_scrum_proyecto" model="ir.actions.act_window">
+        <field name="name">Proyectos</field>
+        <field name="res_model">scrum.proyecto</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Menú Raíz Independiente (Aparece en el selector de aplicaciones) -->
+    <menuitem id="menu_scrum_root" name="Scrum" sequence="10"/>
+
+    <!-- Submenús de la barra superior -->
+    <menuitem id="menu_scrum_proyectos" name="Proyectos" parent="menu_scrum_root" action="action_scrum_proyecto" sequence="1"/>
+    <menuitem id="menu_scrum_sprints" name="Sprints" parent="menu_scrum_root" action="action_scrum_sprint" sequence="2"/>
+    <menuitem id="menu_scrum_historias" name="Historias" parent="menu_scrum_root" action="action_scrum_historia" sequence="3"/>
+    <menuitem id="menu_scrum_tareas" name="Tareas" parent="menu_scrum_root" action="action_scrum_tarea" sequence="4"/>
 </odoo>

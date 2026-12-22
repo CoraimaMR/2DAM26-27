@@ -1,30 +1,32 @@
 from odoo import models, fields
 
 class Historia(models.Model):
-  _name = 'scrum.historia'
-  _descripcion = 'Historia de usuario'
-  
-  titulo = fields.Char (
-    string = 'Titulo',
-    required = True,
-  )
+    _name = 'scrum.historia'
+    _description = 'Historia de usuario'
+    
+    titulo = fields.Char(
+        string='Titulo',
+        required=True,
+    )
 
-  descripcion = fields.Text (
-    string = 'Descripcion',
-  )
+    descripcion = fields.Text(
+        string='Descripcion',
+    )
 
-  prioridad = fields.Selection ([
-      ('baja', 'Baja'),
-      ('media', 'Media'),
-      ('alta', 'Alta'),
-      ('inmediata', 'Inmediata')
-    ])
+    prioridad = fields.Selection([
+        ('baja', 'Baja'),
+        ('media', 'Media'),
+        ('alta', 'Alta'),
+        ('inmediata', 'Inmediata')
+    ], string='Prioridad')
 
-  sprint_id = fields.Many2one (
-    'scrum.sprint',
-  )
+    sprint_id = fields.Many2one(
+        'scrum.sprint',
+        string='Sprint',
+    )
 
-  tarea_ids = fields.One2many (
-    'scrum.tarea',
-    'historia_id',
-  )
+    tarea_ids = fields.One2many(
+        'scrum.tarea',
+        'historia_id',
+        string='Tareas',
+    )
