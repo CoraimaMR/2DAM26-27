@@ -86,6 +86,7 @@ Todo lo que creemos dentro de:
 
 ```PlainText
 addons
+
 ```
 
 aparecerá automáticamente dentro del contenedor.
@@ -129,12 +130,12 @@ ProyectoOdoo
 ---
 
 # 3\. Arrancar Docker
-
 (nosotros ya lo tenemos arrancado, pero es importante que sepáis cómo hacerlo)
 Terminal:
 
 ```Shell
 docker compose up -d
+
 ```
 
 Comprobamos:
@@ -148,6 +149,7 @@ Deberían aparecer:
 ```PlainText
 postgres
 odoo19
+
 ```
 
 ---
@@ -175,6 +177,7 @@ Dentro de PyCharm:
 
 ```PlainText
 addons
+
 ```
 
 clic derecho
@@ -221,12 +224,12 @@ biblioteca
 
 Cada carpeta tiene una responsabilidad concreta.
 
-| Carpeta  | Contenido       |
-| -------- | --------------- |
-| models   | Python          |
-| views    | XML             |
-| security | permisos        |
-| demo     | datos de prueba |
+| Carpeta | Contenido |
+| --- | --- |
+| models | Python |
+| views | XML |
+| security | permisos |
+| demo | datos de prueba |
 
 Es una aplicación organizada siguiendo el principio:
 
@@ -378,7 +381,7 @@ class Libro(models.Model):
         string='Disponible',
         default=True
     )
-```
+``` 
 
 ---
 
@@ -450,13 +453,13 @@ Los alumnos suelen ver esto por primera vez.
 
 Es importante explicar:
 
-No hacemos
+No hacemos:
 
 ```Sql
 CREATE TABLE libro
 ```
 
-Porque Odoo usa un ORM.
+Porque Odoo usa un ORM(Object Relational Mapping).
 
 Nosotros declaramos:
 
@@ -698,6 +701,7 @@ Entramos:
 
 ```Shell
 docker exec -it <nombre_contenedor> bash
+
 ```
 
 por ejemplo:
@@ -821,3 +825,4 @@ El usuario utiliza el módulo
 ```
 
 Este flujo completo suele ser la explicación más útil para que se entienda qué ocurre realmente cuando se instala un módulo Odoo 19 dentro de un entorno Docker como el nuestro.
+

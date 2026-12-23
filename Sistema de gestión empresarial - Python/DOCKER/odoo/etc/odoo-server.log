@@ -5843,3 +5843,396 @@ psycopg2.OperationalError: server closed the connection unexpectedly
 2026-12-22 11:57:10,747 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 6 connections  
 2026-12-22 11:57:10,752 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 
 2026-12-22 11:57:10,758 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-23 12:18:59,287 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-12-23 12:18:59,342 1 INFO ? odoo: Odoo version 19.0-20261215 
+2026-12-23 12:18:59,369 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-12-23 12:18:59,377 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/etc/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-12-23 12:18:59,382 1 INFO ? odoo: database: odoo@db:5432 
+2026-12-23 12:19:00,544 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/odoo/addons 
+2026-12-23 12:19:00,566 1 INFO ? odoo.service.server: Watching addons folder /etc/odoo/addons/19.0 
+2026-12-23 12:19:00,604 1 INFO ? odoo.service.server: Watching addons folder /mnt/extra-addons 
+2026-12-23 12:19:00,644 1 INFO ? odoo.service.server: Watching addons folder /usr/lib/python3/dist-packages/addons 
+2026-12-23 12:19:12,937 1 INFO ? odoo.service.server: AutoReload watcher running with watchdog 
+2026-12-23 12:19:12,977 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on 17d2fb0f8a9d:8069 
+2026-12-23 12:19:19,080 1 INFO ? odoo.service.server: Request timed out: TimeoutError('timed out') 
+2026-12-23 12:19:19,535 1 INFO ? odoo.modules.loading: loading 1 modules... 
+2026-12-23 12:19:19,547 1 INFO ? odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:19:19,760 1 WARNING ? odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:19:19,767 1 WARNING ? odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:19:19,959 1 WARNING ? odoo.modules.module_graph: module scrum: not installable, skipped 
+2026-12-23 12:19:19,971 1 INFO ? odoo.modules.loading: loading 15 modules... 
+2026-12-23 12:19:20,693 1 INFO ? odoo.modules.loading: 15 modules loaded in 0.72s, 0 queries (+0 extra) 
+2026-12-23 12:19:20,984 1 ERROR ? odoo.modules.loading: Some modules are not loaded, some dependencies or manifest may be missing: ['scrum'] 
+2026-12-23 12:19:21,043 1 INFO ? odoo.modules.loading: Modules loaded. 
+2026-12-23 12:19:21,342 1 INFO ? odoo.registry: Registry loaded in 4.242s 
+2026-12-23 12:19:21,348 1 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-12-23 12:19:21,701 1 INFO odoo_db odoo.addons.base.models.res_device: User 2 inserts device log (O2zADV5IPFqor7RoDL6mD22Hr5NcAP_J_5O_LgP5IP) 
+2026-12-23 12:19:22,233 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:22] "GET / HTTP/1.1" 303 - 35 3.450 1.712
+2026-12-23 12:19:24,907 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:24] "GET /odoo HTTP/1.1" 200 - 53 1.693 0.967
+2026-12-23 12:19:25,784 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.proyecto 
+2026-12-23 12:19:25,785 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.proyecto 
+2026-12-23 12:19:25,817 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.sprint 
+2026-12-23 12:19:25,835 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.sprint 
+2026-12-23 12:19:25,840 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.historia 
+2026-12-23 12:19:25,867 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.historia 
+2026-12-23 12:19:25,875 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.tarea 
+2026-12-23 12:19:25,886 1 ERROR odoo_db odoo.addons.base.models.ir_model: Missing model scrum.tarea 
+2026-12-23 12:19:25,894 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:25] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 4 0.189 0.297
+2026-12-23 12:19:25,934 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:25] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 9 0.715 0.259
+2026-12-23 12:19:26,070 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.227 0.340
+2026-12-23 12:19:26,085 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "GET /web/webclient/load_menus HTTP/1.1" 200 - 12 0.862 0.279
+2026-12-23 12:19:26,203 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.016 0.242
+2026-12-23 12:19:26,343 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 3 0.093 0.234
+2026-12-23 12:19:26,615 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "GET /web/webclient/translations?hash=193eee32506049f36283d282644a0d0fa2698c68&lang=es_ES HTTP/1.1" 200 - 2 0.045 1.181
+2026-12-23 12:19:26,771 1 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2026-12-23 12:19:26,882 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "POST /web/dataset/call_kw/biblioteca.libro/get_views#biblioteca.libro.get_views HTTP/1.1" 200 - 22 0.638 0.320
+2026-12-23 12:19:26,883 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:26] "POST /web/action/load HTTP/1.1" 200 - 9 0.968 0.415
+2026-12-23 12:19:28,297 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:28] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.003 0.023
+2026-12-23 12:19:28,813 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:28] "POST /web/dataset/call_kw/scrum.proyecto/web_search_read HTTP/1.1" 200 - 1 0.001 0.018
+2026-12-23 12:19:28,814 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:28] "POST /web/dataset/call_kw/scrum.proyecto/get_views HTTP/1.1" 200 - 1 0.001 0.023
+2026-12-23 12:19:28,835 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:28] "POST /web/action/load HTTP/1.1" 200 - 9 0.041 0.021
+2026-12-23 12:19:33,957 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:33] "POST /web/action/load HTTP/1.1" 200 - 9 0.057 0.063
+2026-12-23 12:19:34,013 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:34] "POST /web/dataset/call_kw/res.config.settings/get_views#res.config.settings.get_views HTTP/1.1" 200 - 9 0.015 0.023
+2026-12-23 12:19:34,414 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:34] "POST /web/dataset/call_kw/res.config.settings/onchange#res.config.settings.onchange HTTP/1.1" 200 - 34 0.345 0.036
+2026-12-23 12:19:34,477 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:34] "POST /base_setup/demo_active HTTP/1.1" 200 - 2 0.002 0.011
+2026-12-23 12:19:34,578 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:34] "POST /base_setup/data HTTP/1.1" 200 - 6 0.087 0.014
+2026-12-23 12:19:35,458 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/action/load HTTP/1.1" 200 - 10 0.011 0.020
+2026-12-23 12:19:35,492 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 5 0.020 0.024
+2026-12-23 12:19:35,506 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.012 0.025
+2026-12-23 12:19:35,566 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.003 0.025
+2026-12-23 12:19:35,625 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 33 0.098 0.090
+2026-12-23 12:19:35,675 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.175 0.051
+2026-12-23 12:19:35,739 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:35] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.011 0.275
+2026-12-23 12:19:40,646 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:40] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 45 0.051 0.041
+2026-12-23 12:19:40,681 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:40] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.003 0.017
+2026-12-23 12:19:40,709 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:40] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:19:44,544 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_uninstall_wizard on ['Scrum'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:19:45,026 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:45] "POST /web/dataset/call_button/ir.module.module/button_uninstall_wizard#ir.module.module.button_uninstall_wizard HTTP/1.1" 200 - 3 0.003 0.498
+2026-12-23 12:19:45,086 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:45] "POST /web/dataset/call_kw/base.module.uninstall/get_views#base.module.uninstall.get_views HTTP/1.1" 200 - 16 0.018 0.024
+2026-12-23 12:19:45,245 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:45] "POST /web/dataset/call_kw/base.module.uninstall/onchange#base.module.uninstall.onchange HTTP/1.1" 200 - 9 0.116 0.028
+2026-12-23 12:19:46,971 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:19:46] "POST /web/dataset/call_kw/base.module.uninstall/web_save#base.module.uninstall.web_save HTTP/1.1" 200 - 12 0.113 0.031
+2026-12-23 12:19:47,005 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_uninstall on ['Scrum'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:19:47,006 1 INFO odoo_db odoo.addons.base.models.ir_module: User #2 triggered module uninstallation 
+2026-12-23 12:19:47,050 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_uninstall on ['Scrum'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:19:47,130 1 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2026-12-23 12:19:47,137 1 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:19:47,176 1 INFO odoo_db odoo.modules.loading: updating modules list 
+2026-12-23 12:19:47,185 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-23 12:19:48,286 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:19:48,289 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:19:51,538 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:19:51,586 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:19:53,384 1 WARNING odoo_db odoo.modules.module_graph: module scrum: not installable, skipped 
+2026-12-23 12:19:53,387 1 INFO odoo_db odoo.modules.loading: loading 15 modules... 
+2026-12-23 12:19:53,399 1 INFO odoo_db odoo.modules.loading: 15 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:19:53,494 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.module_uninstall on ['Scrum'] to user __system__ #1 via n/a 
+2026-12-23 12:19:53,509 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.ui.menu(78, 77, 76, 75, 74) 
+2026-12-23 12:19:53,578 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10928, 10926, 10925, 10927, 10929] 
+2026-12-23 12:19:53,580 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.ui.menu records with IDs: [78, 77, 76, 75, 74] 
+2026-12-23 12:19:53,585 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.actions.act_window(96,) 
+2026-12-23 12:19:53,696 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10924] 
+2026-12-23 12:19:53,698 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.actions.act_window records with IDs: [96] 
+2026-12-23 12:19:53,703 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.ui.view(273,) 
+2026-12-23 12:19:53,947 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10923] 
+2026-12-23 12:19:53,949 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.ui.view records with IDs: [273] 
+2026-12-23 12:19:53,951 1 INFO odoo_db odoo.addons.base.models.ir_model: Orphan ir.model.data records [3, 2, 1] refer to unavailable model 'scrum.tarea' 
+2026-12-23 12:19:53,953 1 INFO odoo_db odoo.addons.base.models.ir_model: Orphan ir.model.data records [2, 1] refer to unavailable model 'scrum.historia' 
+2026-12-23 12:19:53,955 1 INFO odoo_db odoo.addons.base.models.ir_model: Orphan ir.model.data records [2, 1] refer to unavailable model 'scrum.sprint' 
+2026-12-23 12:19:53,958 1 INFO odoo_db odoo.addons.base.models.ir_model: Orphan ir.model.data records [1] refer to unavailable model 'scrum.proyecto' 
+2026-12-23 12:19:53,962 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.actions.act_window(95,) 
+2026-12-23 12:19:53,975 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10781] 
+2026-12-23 12:19:53,977 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.actions.act_window records with IDs: [95] 
+2026-12-23 12:19:53,982 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.ui.view(272, 271) 
+2026-12-23 12:19:53,993 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10780, 10779] 
+2026-12-23 12:19:53,995 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.ui.view records with IDs: [272, 271] 
+2026-12-23 12:19:53,999 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.actions.act_window(94,) 
+2026-12-23 12:19:54,012 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10778] 
+2026-12-23 12:19:54,014 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.actions.act_window records with IDs: [94] 
+2026-12-23 12:19:54,018 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.ui.view(270, 269) 
+2026-12-23 12:19:54,031 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10777, 10776] 
+2026-12-23 12:19:54,033 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.ui.view records with IDs: [270, 269] 
+2026-12-23 12:19:54,037 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.actions.act_window(93,) 
+2026-12-23 12:19:54,056 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10775] 
+2026-12-23 12:19:54,058 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.actions.act_window records with IDs: [93] 
+2026-12-23 12:19:54,062 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.ui.view(268, 267, 266) 
+2026-12-23 12:19:54,074 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10772, 10774, 10773] 
+2026-12-23 12:19:54,076 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.ui.view records with IDs: [268, 267, 266] 
+2026-12-23 12:19:54,079 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.model.access(188, 187, 186, 185) 
+2026-12-23 12:19:54,091 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10771, 10768, 10769, 10770] 
+2026-12-23 12:19:54,093 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.access records with IDs: [188, 187, 186, 185] 
+2026-12-23 12:19:54,131 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.model.fields.selection(801, 800, 799, 798, 797, 796, 795, 794) 
+2026-12-23 12:19:54,150 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10766, 10764, 10767, 10765, 10763, 10762, 10760, 10761] 
+2026-12-23 12:19:54,152 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.fields.selection records with IDs: [801, 800, 799, 798, 797, 796, 795, 794] 
+2026-12-23 12:19:54,172 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.model.fields(2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2010, 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2000, 1999, 1998, 1997, 1996, 1995, 1994, 1993, 1992, 1991, 1990, 1988, 1987, 1986, 1985, 1984, 1983, 1982, 1981, 1980, 1979, 1978) 
+2026-12-23 12:19:54,621 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10757, 10756, 10752, 10750, 10753, 10754, 10755, 10751, 10759, 10758, 10724, 10723, 10718, 10716, 10720, 10719, 10717, 10721, 10722, 10726, 10725, 10736, 10735, 10728, 10732, 10731, 10730, 10734, 10729, 10733, 10738, 10737, 10743, 10746, 10745, 10740, 10744, 10742, 10741, 10748, 10747] 
+2026-12-23 12:19:54,626 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2010, 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2000, 1999, 1998, 1997, 1996, 1995, 1994, 1993, 1992, 1991, 1990, 1988, 1987, 1986, 1985, 1984, 1983, 1982, 1981, 1980, 1979, 1978] 
+2026-12-23 12:19:54,736 1 INFO odoo_db odoo.addons.base.models.ir_model: Deleting ir.model(165, 164, 163, 162) 
+2026-12-23 12:19:54,762 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10786, 10785, 10782, 10783, 10784, 10787, 10788, 10789] 
+2026-12-23 12:19:54,764 1 INFO odoo_db odoo.addons.base.models.ir_model: The model scrum.historia could not be dropped because it did not exist in the registry. 
+2026-12-23 12:19:54,766 1 INFO odoo_db odoo.addons.base.models.ir_model: The model scrum.tarea could not be dropped because it did not exist in the registry. 
+2026-12-23 12:19:54,768 1 INFO odoo_db odoo.addons.base.models.ir_model: The model scrum.sprint could not be dropped because it did not exist in the registry. 
+2026-12-23 12:19:54,770 1 INFO odoo_db odoo.addons.base.models.ir_model: The model scrum.proyecto could not be dropped because it did not exist in the registry. 
+2026-12-23 12:19:54,889 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10714, 10711, 10712, 10713] 
+2026-12-23 12:19:54,891 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model records with IDs: [165, 164, 163, 162] 
+2026-12-23 12:19:54,893 1 INFO odoo_db odoo.addons.base.models.ir_model: ir.model.data could not be deleted ([]) 
+2026-12-23 12:19:54,900 1 INFO odoo_db odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [10929, 10928, 10927, 10926, 10925, 10924, 10923, 10789, 10788, 10787, 10786, 10785, 10784, 10783, 10782, 10781, 10780, 10779, 10778, 10777, 10776, 10775, 10774, 10773, 10772, 10771, 10770, 10769, 10768, 10767, 10766, 10765, 10764, 10763, 10762, 10761, 10760, 10759, 10758, 10757, 10756, 10755, 10754, 10753, 10752, 10751, 10750, 10749, 10748, 10747, 10746, 10745, 10744, 10743, 10742, 10741, 10740, 10739, 10738, 10737, 10736, 10735, 10734, 10733, 10732, 10731, 10730, 10729, 10728, 10727, 10726, 10725, 10724, 10723, 10722, 10721, 10720, 10719, 10718, 10717, 10716, 10715, 10714, 10713, 10712, 10711] 
+2026-12-23 12:19:54,922 1 INFO odoo_db odoo.modules.loading: Reloading registry once more after uninstalling modules 
+2026-12-23 12:19:54,962 1 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2026-12-23 12:19:54,968 1 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-12-23 12:19:54,999 1 INFO odoo_db odoo.modules.loading: updating modules list 
+2026-12-23 12:19:55,005 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-23 12:19:55,805 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:19:55,808 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:19:59,160 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:20:00,607 1 INFO odoo_db odoo.modules.loading: loading 15 modules... 
+2026-12-23 12:20:00,617 1 INFO odoo_db odoo.modules.loading: 15 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:20:01,007 1 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2026-12-23 12:20:01,121 1 INFO odoo_db odoo.registry: Registry changed, signaling through the database 
+2026-12-23 12:20:01,200 1 INFO odoo_db odoo.registry: Registry loaded in 6.276s 
+2026-12-23 12:20:01,209 1 INFO odoo_db odoo.registry: Registry changed, signaling through the database 
+2026-12-23 12:20:01,231 1 INFO odoo_db odoo.registry: Registry loaded in 14.145s 
+2026-12-23 12:20:01,243 1 INFO odoo_db odoo.addons.base.models.ir_module: getting next ir.actions.todo() 
+2026-12-23 12:20:01,246 1 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-12-23 12:20:01,305 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:01] "POST /web/dataset/call_button/base.module.uninstall/action_uninstall#base.module.uninstall.action_uninstall HTTP/1.1" 200 - 4086 4.633 9.687
+2026-12-23 12:20:01,462 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:01] "POST /web/dataset/call_kw/ir.model/get_views#ir.model.get_views HTTP/1.1" 200 - 48 0.116 1.781
+2026-12-23 12:20:01,533 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:01] "POST /web/dataset/call_kw/ir.model/web_read#ir.model.web_read HTTP/1.1" 200 - 6 0.006 0.039
+2026-12-23 12:20:02,328 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /odoo HTTP/1.1" 200 - 54 0.056 0.928
+2026-12-23 12:20:02,408 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /web/webclient/load_menus HTTP/1.1" 200 - 10 0.012 0.040
+2026-12-23 12:20:02,483 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 6 0.005 0.016
+2026-12-23 12:20:02,540 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /web/webclient/translations?hash=&lang=es_ES HTTP/1.1" 200 - 2 0.001 0.042
+2026-12-23 12:20:02,593 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 4 0.004 0.030
+2026-12-23 12:20:02,634 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "POST /web/action/load HTTP/1.1" 200 - 9 0.010 0.018
+2026-12-23 12:20:02,657 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.018 0.032
+2026-12-23 12:20:02,663 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.001 0.039
+2026-12-23 12:20:02,708 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "POST /web/dataset/call_kw/biblioteca.libro/get_views#biblioteca.libro.get_views HTTP/1.1" 200 - 19 0.021 0.029
+2026-12-23 12:20:02,734 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:02] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 3 0.003 0.009
+2026-12-23 12:20:04,328 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:04] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.024
+2026-12-23 12:20:05,147 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/action/load HTTP/1.1" 200 - 10 0.005 0.018
+2026-12-23 12:20:05,264 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 38 0.039 0.059
+2026-12-23 12:20:05,299 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 1 0.001 0.014
+2026-12-23 12:20:05,332 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.004 0.022
+2026-12-23 12:20:05,375 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 50 0.056 0.034
+2026-12-23 12:20:05,381 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.005 0.086
+2026-12-23 12:20:05,458 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:05] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.003 0.012
+2026-12-23 12:20:06,426 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:06] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.045 0.029
+2026-12-23 12:20:06,447 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:06] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.006 0.086
+2026-12-23 12:20:06,505 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:06] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.014
+2026-12-23 12:20:07,111 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:07] "POST /web/action/load HTTP/1.1" 200 - 9 0.005 0.017
+2026-12-23 12:20:07,198 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:07] "POST /web/dataset/call_kw/base.module.update/get_views#base.module.update.get_views HTTP/1.1" 200 - 11 0.015 0.036
+2026-12-23 12:20:07,266 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:07] "POST /web/dataset/call_kw/base.module.update/onchange#base.module.update.onchange HTTP/1.1" 200 - 2 0.007 0.026
+2026-12-23 12:20:08,130 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:08] "POST /web/dataset/call_kw/base.module.update/web_save#base.module.update.web_save HTTP/1.1" 200 - 5 0.074 0.020
+2026-12-23 12:20:08,169 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:20:08,868 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:20:08,869 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:20:12,298 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:20:13,496 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:13] "POST /web/dataset/call_button/base.module.update/update_module#base.module.update.update_module HTTP/1.1" 200 - 1731 1.175 4.173
+2026-12-23 12:20:14,423 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2026-12-23 12:20:14,582 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) starting 
+2026-12-23 12:20:14,714 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Portal Users Deletion' (2) fully done (#loop 1; done 0; remaining 0; duration 0.13s) 
+2026-12-23 12:20:14,794 1 INFO odoo_db odoo.models.unlink: User #1 deleted base.module.upgrade records with IDs: [1] 
+2026-12-23 12:20:14,850 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2026-12-23 12:20:14,885 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2026-12-23 12:20:14,953 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 1 entries 
+2026-12-23 12:20:15,563 1 INFO odoo_db odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index 
+2026-12-23 12:20:17,094 1 INFO odoo_db odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2026-12-23 12:20:17,187 1 INFO odoo_db odoo.models.unlink: User #1 deleted base.module.update records with IDs: [34, 35, 36, 37, 38, 39, 40, 41, 42] 
+2026-12-23 12:20:17,281 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2026-12-23 12:20:17,474 1 INFO odoo_db odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2026-12-23 12:20:17,649 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 0; remaining 0; duration 3.23s) 
+2026-12-23 12:20:18,718 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:18] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.030 0.040
+2026-12-23 12:20:18,751 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:18] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.004 0.018
+2026-12-23 12:20:18,779 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:18] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.013
+2026-12-23 12:20:23,174 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_install on ['SCRUM Manager'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:20:23,176 1 INFO odoo_db odoo.addons.base.models.ir_module: User #2 triggered module installation 
+2026-12-23 12:20:23,180 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['SCRUM Manager'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:20:23,272 1 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2026-12-23 12:20:23,280 1 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:20:23,322 1 INFO odoo_db odoo.modules.loading: updating modules list 
+2026-12-23 12:20:23,326 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-23 12:20:24,060 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:20:24,061 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:20:26,161 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:20:27,036 1 INFO odoo_db odoo.modules.loading: loading 16 modules... 
+2026-12-23 12:20:27,046 1 INFO odoo_db odoo.modules.loading: Loading module scrum_manager (16/16) 
+2026-12-23 12:20:27,405 1 INFO odoo_db odoo.registry: module scrum_manager: creating or updating database tables 
+2026-12-23 12:20:28,437 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/security/ir.model.access.csv 
+2026-12-23 12:20:28,513 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/proyecto_views.xml 
+2026-12-23 12:20:28,773 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/sprint_views.xml 
+2026-12-23 12:20:28,823 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/historia_views.xml 
+2026-12-23 12:20:28,859 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/tarea_views.xml 
+2026-12-23 12:20:28,971 1 INFO odoo_db odoo.addons.base.models.ir_module: module scrum_manager: no translation for language es_ES 
+2026-12-23 12:20:28,989 1 INFO odoo_db odoo.modules.loading: Module scrum_manager loaded in 1.94s, 233 queries (+233 other) 
+2026-12-23 12:20:28,991 1 INFO odoo_db odoo.modules.loading: 16 modules loaded in 1.95s, 233 queries (+233 extra) 
+2026-12-23 12:20:29,492 1 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2026-12-23 12:20:29,503 1 INFO odoo_db odoo.registry: Registry changed, signaling through the database 
+2026-12-23 12:20:29,515 1 INFO odoo_db odoo.registry: Registry loaded in 6.259s 
+2026-12-23 12:20:29,516 1 INFO odoo_db odoo.addons.base.models.ir_module: getting next ir.actions.todo() 
+2026-12-23 12:20:29,534 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:29] "POST /web/dataset/call_button/ir.module.module/button_immediate_install#ir.module.module.button_immediate_install HTTP/1.1" 200 - 2451 2.658 3.719
+2026-12-23 12:20:29,565 1 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-12-23 12:20:30,366 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /odoo HTTP/1.1" 200 - 58 0.033 0.778
+2026-12-23 12:20:30,475 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /web/webclient/load_menus HTTP/1.1" 200 - 11 0.019 0.063
+2026-12-23 12:20:30,531 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 6 0.008 0.010
+2026-12-23 12:20:30,571 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /web/webclient/translations?hash=&lang=es_ES HTTP/1.1" 200 - 2 0.002 0.041
+2026-12-23 12:20:30,616 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 4 0.003 0.025
+2026-12-23 12:20:30,658 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "POST /web/action/load HTTP/1.1" 200 - 9 0.013 0.018
+2026-12-23 12:20:30,678 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.018 0.035
+2026-12-23 12:20:30,686 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.003 0.042
+2026-12-23 12:20:30,723 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "POST /web/dataset/call_kw/biblioteca.libro/get_views#biblioteca.libro.get_views HTTP/1.1" 200 - 22 0.017 0.025
+2026-12-23 12:20:30,758 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:30] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 3 0.003 0.017
+2026-12-23 12:20:32,340 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:32] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.015
+2026-12-23 12:20:38,673 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:38] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.003 0.011
+2026-12-23 12:20:41,249 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:41] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 2 0.003 0.014
+2026-12-23 12:20:42,028 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:42] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.001 0.012
+2026-12-23 12:20:46,020 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:46] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.002 0.016
+2026-12-23 12:20:46,587 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:46] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.002 0.016
+2026-12-23 12:20:47,041 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:47] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.002 0.014
+2026-12-23 12:20:47,697 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:47] "POST /web/dataset/call_kw/biblioteca.libro/web_read#biblioteca.libro.web_read HTTP/1.1" 200 - 2 0.003 0.070
+2026-12-23 12:20:48,087 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:20:48] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:21:12,660 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "GET /odoo/action-90 HTTP/1.1" 200 - 8 0.008 0.045
+2026-12-23 12:21:12,694 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "GET /web/webclient/load_menus HTTP/1.1" 200 - 1 0.001 0.012
+2026-12-23 12:21:12,914 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 4 0.012 0.042
+2026-12-23 12:21:12,936 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 3 0.016 0.042
+2026-12-23 12:21:12,966 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "POST /web/dataset/call_kw/biblioteca.libro/get_views#biblioteca.libro.get_views HTTP/1.1" 200 - 2 0.004 0.015
+2026-12-23 12:21:12,974 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 8 0.008 0.023
+2026-12-23 12:21:12,978 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:12] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 2 0.003 0.010
+2026-12-23 12:21:13,062 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:13] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.001 0.027
+2026-12-23 12:21:14,659 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:14] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.020
+2026-12-23 12:21:15,376 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:15] "POST /web/action/load HTTP/1.1" 200 - 9 0.009 0.027
+2026-12-23 12:21:15,378 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:15] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 2 0.004 0.022
+2026-12-23 12:21:16,602 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:16] "POST /web/action/load HTTP/1.1" 200 - 9 0.005 0.018
+2026-12-23 12:21:16,653 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:16] "POST /web/dataset/call_kw/scrum.proyecto/get_views#scrum.proyecto.get_views HTTP/1.1" 200 - 22 0.013 0.026
+2026-12-23 12:21:16,693 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:16] "POST /web/dataset/call_kw/scrum.proyecto/web_search_read#scrum.proyecto.web_search_read HTTP/1.1" 200 - 5 0.009 0.018
+2026-12-23 12:21:19,781 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:19] "POST /web/dataset/call_kw/biblioteca.libro/web_search_read#biblioteca.libro.web_search_read HTTP/1.1" 200 - 2 0.002 0.012
+2026-12-23 12:21:21,279 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/action/load HTTP/1.1" 200 - 10 0.007 0.022
+2026-12-23 12:21:21,383 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 38 0.032 0.059
+2026-12-23 12:21:21,416 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 1 0.001 0.013
+2026-12-23 12:21:21,468 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.009 0.030
+2026-12-23 12:21:21,497 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.005 0.085
+2026-12-23 12:21:21,498 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 50 0.060 0.035
+2026-12-23 12:21:21,559 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:21] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:21:23,836 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:23] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.008 0.149
+2026-12-23 12:21:23,850 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:23] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.058 0.115
+2026-12-23 12:21:23,904 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:23] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.017
+2026-12-23 12:21:25,986 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:25] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.030 0.041
+2026-12-23 12:21:26,021 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:26] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.006 0.020
+2026-12-23 12:21:26,110 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:26] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.009 0.037
+2026-12-23 12:21:27,250 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:27] "POST /web/action/load HTTP/1.1" 200 - 9 0.006 0.019
+2026-12-23 12:21:27,302 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:27] "POST /web/dataset/call_kw/base.module.update/get_views#base.module.update.get_views HTTP/1.1" 200 - 11 0.008 0.024
+2026-12-23 12:21:27,338 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:27] "POST /web/dataset/call_kw/base.module.update/onchange#base.module.update.onchange HTTP/1.1" 200 - 2 0.003 0.017
+2026-12-23 12:21:28,286 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:28] "POST /web/dataset/call_kw/base.module.update/web_save#base.module.update.web_save HTTP/1.1" 200 - 5 0.004 0.031
+2026-12-23 12:21:28,319 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:21:29,056 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:21:29,058 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:21:31,837 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:21:32,892 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:32] "POST /web/dataset/call_button/base.module.update/update_module#base.module.update.update_module HTTP/1.1" 200 - 1731 1.042 3.549
+2026-12-23 12:21:40,409 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:40] "POST /web/action/load HTTP/1.1" 200 - 9 0.006 0.020
+2026-12-23 12:21:40,461 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:40] "POST /web/dataset/call_kw/base.module.upgrade/get_views#base.module.upgrade.get_views HTTP/1.1" 200 - 10 0.007 0.023
+2026-12-23 12:21:40,495 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:40] "POST /web/dataset/call_kw/base.module.upgrade/onchange#base.module.upgrade.onchange HTTP/1.1" 200 - 2 0.002 0.016
+2026-12-23 12:21:41,486 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/base.module.upgrade/web_save#base.module.upgrade.web_save HTTP/1.1" 200 - 5 0.033 0.020
+2026-12-23 12:21:41,520 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_button/base.module.upgrade/config#base.module.upgrade.config HTTP/1.1" 200 - 1 0.002 0.019
+2026-12-23 12:21:41,602 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /odoo/apps HTTP/1.1" 200 - 8 0.005 0.052
+2026-12-23 12:21:41,635 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /web/webclient/load_menus HTTP/1.1" 200 - 1 0.001 0.013
+2026-12-23 12:21:41,717 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 4 0.004 0.016
+2026-12-23 12:21:41,754 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /bus/websocket_worker_bundle?v=19.0-3 HTTP/1.1" 304 - 3 0.004 0.038
+2026-12-23 12:21:41,808 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 2 0.004 0.047
+2026-12-23 12:21:41,815 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 1 0.003 0.031
+2026-12-23 12:21:41,821 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 8 0.016 0.053
+2026-12-23 12:21:41,866 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.005 0.033
+2026-12-23 12:21:41,906 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.075 0.044
+2026-12-23 12:21:41,906 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "GET /websocket?version=19.0-3 HTTP/1.1" 101 - 1 0.002 0.051
+2026-12-23 12:21:41,918 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.009 0.118
+2026-12-23 12:21:41,936 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:41] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.013
+2026-12-23 12:21:43,656 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:43] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.012
+2026-12-23 12:21:44,558 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:44] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.058 0.037
+2026-12-23 12:21:44,571 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:44] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 3 0.006 0.099
+2026-12-23 12:21:44,634 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:44] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.016
+2026-12-23 12:21:46,469 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:46] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.004 0.016
+2026-12-23 12:21:46,492 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:46] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.010
+2026-12-23 12:21:46,502 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:46] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 47 0.029 0.034
+2026-12-23 12:21:48,277 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:48] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.025
+2026-12-23 12:21:48,306 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:48] "POST /web/dataset/call_kw/ir.module.module/get_views#ir.module.module.get_views HTTP/1.1" 200 - 1 0.001 0.016
+2026-12-23 12:21:48,357 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:48] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 9 0.006 0.030
+2026-12-23 12:21:48,449 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:48] "GET /web/image/ir.module.module/541/icon_image?unique=1798028387000 HTTP/1.1" 200 - 3 0.002 0.020
+2026-12-23 12:21:51,408 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:51] "POST /web/action/load HTTP/1.1" 200 - 11 0.015 0.027
+2026-12-23 12:21:51,440 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:51] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.012
+2026-12-23 12:21:51,446 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:51] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.005 0.016
+2026-12-23 12:21:51,484 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:51] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.012
+2026-12-23 12:21:54,878 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:54] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.016
+2026-12-23 12:21:54,929 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:54] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 9 0.008 0.027
+2026-12-23 12:21:54,984 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:21:54] "GET /web/image/ir.module.module/727/icon_image?unique=1798028423000 HTTP/1.1" 200 - 3 0.004 0.021
+2026-12-23 12:21:58,068 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_upgrade on ['SCRUM Manager'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:21:58,072 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['SCRUM Manager'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:21:58,074 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['SCRUM Manager'] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:21:58,805 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:21:58,808 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:22:01,667 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:22:02,859 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user coraimamr1503@gmail.com #2 via 172.18.0.1 
+2026-12-23 12:22:02,922 1 INFO odoo_db odoo.modules.loading: loading 1 modules... 
+2026-12-23 12:22:02,931 1 INFO odoo_db odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-12-23 12:22:02,974 1 INFO odoo_db odoo.modules.loading: updating modules list 
+2026-12-23 12:22:02,978 1 INFO odoo_db odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-12-23 12:22:03,795 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'biblioteca', defaulting to '' 
+2026-12-23 12:22:03,798 1 WARNING odoo_db odoo.modules.module: Missing `license` key in manifest for 'biblioteca', defaulting to LGPL-3 
+2026-12-23 12:22:06,741 1 WARNING odoo_db odoo.modules.module: Missing `author` key in manifest for 'scrum_manager', defaulting to '' 
+2026-12-23 12:22:08,371 1 INFO odoo_db odoo.modules.loading: loading 16 modules... 
+2026-12-23 12:22:08,375 1 INFO odoo_db odoo.modules.loading: Loading module scrum_manager (4/16) 
+2026-12-23 12:22:08,396 1 INFO odoo_db odoo.registry: module scrum_manager: creating or updating database tables 
+2026-12-23 12:22:08,446 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/security/ir.model.access.csv 
+2026-12-23 12:22:08,480 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/proyecto_views.xml 
+2026-12-23 12:22:08,556 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/sprint_views.xml 
+2026-12-23 12:22:08,616 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/historia_views.xml 
+2026-12-23 12:22:08,667 1 INFO odoo_db odoo.modules.loading: loading scrum_manager/views/tarea_views.xml 
+2026-12-23 12:22:08,967 1 INFO odoo_db odoo.addons.base.models.ir_module: module scrum_manager: no translation for language es_ES 
+2026-12-23 12:22:09,002 1 INFO odoo_db odoo.modules.loading: Module scrum_manager loaded in 0.63s, 202 queries (+202 other) 
+2026-12-23 12:22:09,021 1 INFO odoo_db odoo.modules.loading: 16 modules loaded in 0.65s, 202 queries (+202 extra) 
+2026-12-23 12:22:09,367 1 INFO odoo_db odoo.registry: verifying fields for every extended model 
+2026-12-23 12:22:09,923 1 INFO odoo_db odoo.modules.loading: Modules loaded. 
+2026-12-23 12:22:09,933 1 INFO odoo_db odoo.registry: Registry changed, signaling through the database 
+2026-12-23 12:22:09,946 1 INFO odoo_db odoo.registry: Registry loaded in 7.041s 
+2026-12-23 12:22:09,950 1 INFO odoo_db odoo.addons.base.models.ir_module: getting next ir.actions.todo() 
+2026-12-23 12:22:09,980 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:09] "POST /web/dataset/call_button/ir.module.module/button_immediate_upgrade#ir.module.module.button_immediate_upgrade HTTP/1.1" 200 - 4172 3.136 8.795
+2026-12-23 12:22:10,046 1 INFO odoo_db odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-12-23 12:22:11,347 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:11] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.007 0.015
+2026-12-23 12:22:11,366 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:11] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 4 0.014 0.033
+2026-12-23 12:22:11,370 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:11] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.007 0.032
+2026-12-23 12:22:11,717 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:11] "GET /odoo HTTP/1.1" 200 - 58 0.083 1.615
+2026-12-23 12:22:12,350 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:12] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.002 0.025
+2026-12-23 12:22:15,908 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:15] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range#ir.module.module.search_panel_select_range HTTP/1.1" 200 - 49 0.032 0.040
+2026-12-23 12:22:15,959 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:15] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.007 0.031
+2026-12-23 12:22:15,995 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:15] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:22:17,055 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) starting 
+2026-12-23 12:22:17,154 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'auth_totp.device' delete 0 entries 
+2026-12-23 12:22:17,167 1 INFO odoo_db odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2026-12-23 12:22:17,297 1 INFO odoo_db odoo.addons.base.models.res_users: GC 'res.users.apikeys' delete 0 entries 
+2026-12-23 12:22:17,359 1 INFO odoo_db odoo.addons.api_doc.models.ir_attachment: GC'd 0 /doc cached index 
+2026-12-23 12:22:18,383 1 INFO odoo_db odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2026-12-23 12:22:18,437 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2026-12-23 12:22:18,453 1 INFO odoo_db odoo.addons.base.models.res_device: GC device logs delete 0 entries 
+2026-12-23 12:22:18,466 1 INFO odoo_db odoo.addons.base.models.ir_cron: Job 'Base: Auto-vacuum internal data' (1) fully done (#loop 1; done 0; remaining 0; duration 1.41s) 
+2026-12-23 12:22:19,231 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:19] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.015
+2026-12-23 12:22:19,282 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:19] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 11 0.008 0.029
+2026-12-23 12:22:19,330 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:19] "GET /web/image/ir.module.module/47/icon_image?unique=1797936278000 HTTP/1.1" 200 - 4 0.003 0.016
+2026-12-23 12:22:22,253 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:22] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.003 0.012
+2026-12-23 12:22:22,262 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:22] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.007 0.018
+2026-12-23 12:22:22,304 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:22] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:22:24,442 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:24] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.014
+2026-12-23 12:22:24,491 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:24] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 9 0.007 0.027
+2026-12-23 12:22:26,040 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:26] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.006 0.019
+2026-12-23 12:22:26,048 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:26] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.005 0.018
+2026-12-23 12:22:26,049 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:26] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.010 0.027
+2026-12-23 12:22:27,862 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:27] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.012
+2026-12-23 12:22:27,921 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:27] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 9 0.013 0.028
+2026-12-23 12:22:27,963 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:27] "GET /web/image/ir.module.module/727/icon_image?unique=1798028522000 HTTP/1.1" 200 - 3 0.002 0.013
+2026-12-23 12:22:29,458 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:29] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.015
+2026-12-23 12:22:29,462 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:29] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.012
+2026-12-23 12:22:29,469 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:29] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.008 0.020
+2026-12-23 12:22:31,387 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:31] "POST /web/dataset/call_button/ir.module.module/more_info#ir.module.module.more_info HTTP/1.1" 200 - 1 0.001 0.015
+2026-12-23 12:22:31,437 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:31] "POST /web/dataset/call_kw/ir.module.module/web_read#ir.module.module.web_read HTTP/1.1" 200 - 9 0.008 0.029
+2026-12-23 12:22:32,104 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:32] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.005 0.016
+2026-12-23 12:22:32,115 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:32] "POST /web/dataset/call_kw/ir.module.module/check_module_update#ir.module.module.check_module_update HTTP/1.1" 200 - 2 0.002 0.018
+2026-12-23 12:22:32,117 1 INFO odoo_db werkzeug: 172.18.0.1 - - [23/Dec/2026 12:22:32] "POST /web/dataset/call_kw/ir.module.module/web_search_read#ir.module.module.web_search_read HTTP/1.1" 200 - 2 0.010 0.026
+2026-12-23 12:22:43,946 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-12-23 12:22:43,948 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-12-23 12:22:44,118 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 9 connections  
+2026-12-23 12:22:44,135 1 INFO ? odoo.service.server: cron1 max age (0s) reached, releasing connection. 
+2026-12-23 12:22:44,147 1 INFO ? odoo.service.server: cron0 max age (0s) reached, releasing connection. 

@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_scrum_proyecto,scrum.proyecto,model_scrum_proyecto,base.group_user,1,1,1,1
+access_scrum_sprint,scrum.sprint,model_scrum_sprint,base.group_user,1,1,1,1
+access_scrum_historia,scrum.historia,model_scrum_historia,base.group_user,1,1,1,1
+access_scrum_tarea,scrum.tarea,model_scrum_tarea,base.group_user,1,1,1,1
